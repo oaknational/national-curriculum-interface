@@ -1,0 +1,130 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`RsheGuidanceBanner > renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV hGpqDc feMNTo sc-fTFNpJ Ekgfc"
+      data-testid="oak-inline-banner"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV dcgCHr bMyPQl"
+      >
+        <div
+          class="sc-bdnzMm jKnkAY"
+        >
+          <span
+            class="sc-bdnzMm fCsoRi"
+            data-testid="inline-banner-icon"
+          >
+            <img
+              alt=""
+              class="sc-gtsusp kLhrfN"
+              data-nimg="fill"
+              decoding="async"
+              loading="lazy"
+              src="https://res.cloudinary.com/oak-web-application/image/upload/v1709052869/icons/Icon_Info_vsx3xi.svg"
+              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+            />
+          </span>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV jBHCIb imjLXB"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV jBHCIb hMmmLc"
+          >
+            <div
+              class="sc-bdnzMm Hznjb"
+              data-testid="inline-banner-message"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV jBHCIb boSfQF"
+              >
+                <div
+                  class="sc-bdnzMm sc-bTJRnj Hznjb koecaB"
+                >
+                  This content should be used alongside the RSHE statutory guidance. The statutory guidance contains the full requirements and should always be referred to.
+                </div>
+                <div
+                  class="sc-bdnzMm sc-hQYpHy jKnkAY gXrZGw"
+                >
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV sc-fnWakf gjxWlf jtdiKs eTIKtJ"
+                  >
+                    <a
+                      aria-label="Read the RSHE guidance (this will open in a new tab)"
+                      class="sc-fujAuS sc-hBMWDO edxOIi bxVYOC"
+                      href="https://www.gov.uk/government/publications/relationships-education-relationships-and-sex-education-rse-and-health-education"
+                      rel="noreferrer"
+                      target="_blank"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV hIeRKA canUUw"
+                      >
+                        <span
+                          class="sc-iCoJwv kYKvdV"
+                        >
+                          Read the RSHE guidance
+                        </span>
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jMGMXa eIAwww icon-container"
+                        >
+                          <div
+                            class="sc-bdnzMm cwPKwE"
+                          >
+                            <span
+                              class="sc-bdnzMm jdKdae shadow"
+                            >
+                              <img
+                                alt=""
+                                class="sc-gtsusp gSPeBJ"
+                                data-nimg="fill"
+                                decoding="async"
+                                loading="lazy"
+                                src="https://res.cloudinary.com/oak-web-application/image/upload/v1699953892/icons/hlxmejse3mcr4tqo6t8u.svg"
+                                style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                              />
+                            </span>
+                            <span
+                              class="sc-bdnzMm godmSe highlight"
+                            >
+                              <img
+                                alt=""
+                                class="sc-gtsusp dprWEp"
+                                data-nimg="fill"
+                                decoding="async"
+                                loading="lazy"
+                                src="https://res.cloudinary.com/oak-web-application/image/upload/v1699953892/icons/hlxmejse3mcr4tqo6t8u.svg"
+                                style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                              />
+                            </span>
+                            <span
+                              class="sc-bdnzMm gzpPvq"
+                              data-icon-for="button"
+                            >
+                              <img
+                                alt=""
+                                class="sc-gtsusp cQdhqx"
+                                data-nimg="fill"
+                                decoding="async"
+                                loading="lazy"
+                                src="https://res.cloudinary.com/oak-web-application/image/upload/v1699953892/icons/hlxmejse3mcr4tqo6t8u.svg"
+                                style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                              />
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

@@ -1,0 +1,165 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SideMenuNav > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV dTkas jiDvWg"
+    >
+      <span
+        class="sc-iCoJwv cmDgVA"
+        id="_r_0_"
+      >
+        Test
+      </span>
+      <nav
+        aria-labelledby="_r_0_"
+        class="sc-bdnzMm jKnkAY"
+        data-testid="side-menu-nav"
+      >
+        <ul
+          class="sc-iwajGE keudcE"
+        >
+          <li
+            class="sc-dlMAwk JiMfI"
+          >
+            <a
+              class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+              href="#test1"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+              >
+                <span
+                  class="sc-iCoJwv bysdme"
+                >
+                  Test 1
+                </span>
+              </div>
+              <span
+                class="sc-bdnzMm UTusV"
+              >
+                <img
+                  alt=""
+                  class="sc-gtsusp cgdDeM"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </span>
+            </a>
+            <div
+              class="sc-bdnzMm dDbAMh"
+            >
+              <a
+                class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-bTJRnj fJajVa"
+                href="#test1"
+              >
+                <span
+                  class="sc-iCoJwv gVIhdG"
+                >
+                  Test 1
+                </span>
+              </a>
+            </div>
+          </li>
+          <li
+            class="sc-dlMAwk JiMfI"
+          >
+            <a
+              aria-current="true"
+              class="sc-EhWEN fFhcOs sc-dwxWWy cBQYmV"
+              href="#test2"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+              >
+                <span
+                  class="sc-iCoJwv drvCuw"
+                >
+                  Test 2
+                </span>
+              </div>
+              <span
+                class="sc-bdnzMm UTusV"
+              >
+                <img
+                  alt=""
+                  class="sc-gtsusp cgdDeM"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </span>
+            </a>
+            <div
+              class="sc-bdnzMm dDbAMh"
+            >
+              <a
+                aria-current="true"
+                class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-bTJRnj fJajVa"
+                href="#test2"
+              >
+                <span
+                  class="sc-iCoJwv gVIhdG"
+                >
+                  Test 2
+                </span>
+              </a>
+            </div>
+          </li>
+          <li
+            class="sc-dlMAwk JiMfI"
+          >
+            <a
+              class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+              href="#test3"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+              >
+                <span
+                  class="sc-iCoJwv bysdme"
+                >
+                  Test 3
+                </span>
+              </div>
+              <span
+                class="sc-bdnzMm UTusV"
+              >
+                <img
+                  alt=""
+                  class="sc-gtsusp cgdDeM"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </span>
+            </a>
+            <div
+              class="sc-bdnzMm dDbAMh"
+            >
+              <a
+                class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-bTJRnj fJajVa"
+                href="#test3"
+              >
+                <span
+                  class="sc-iCoJwv gVIhdG"
+                >
+                  Test 3
+                </span>
+              </a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</body>
+`;

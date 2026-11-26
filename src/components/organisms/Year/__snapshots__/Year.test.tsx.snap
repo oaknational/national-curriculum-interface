@@ -1,0 +1,241 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Year > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV qIZMZ gxrXpr"
+      style="margin-bottom: 10vh;"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV jKnkAY dfvSmk"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+            id="strand-1"
+            style="scroll-margin-top: 16px;"
+          >
+            <h3
+              class="sc-hHEhZx dVjLLR"
+            >
+              Strand 1
+            </h3>
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY dfvSmk"
+            >
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                A test description
+              </p>
+            </div>
+          </div>
+          <div
+            class="sc-bdnzMm sc-jSFiLV jUlYMz dxEusI"
+            id="strand-1-substrand-1"
+            style="scroll-margin-top: 16px;"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+            >
+              <h4
+                class="sc-hHEhZx krsA-DY"
+              >
+                Substrand 1
+              </h4>
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Sub strand description
+              </p>
+            </div>
+            <div
+              class="sc-bdnzMm sc-jSFiLV fDZzFM jtdiKs"
+            />
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+            >
+              <p
+                class="sc-fKgHfm kgqylV"
+                data-testid="sub-strand-statement"
+              >
+                Pupils should be taught to/about...
+              </p>
+              <ul
+                class="sc-bdnzMm sc-jSFiLV sc-fiCWFp jKnkAY dxEusI cHIexT"
+              >
+                <li
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+                >
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                  >
+                    <p
+                      class="sc-fKgHfm ffYtDl"
+                    >
+                      Cd 1
+                    </p>
+                  </div>
+                  <ul
+                    class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+                  >
+                    <li
+                      class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                      >
+                        <p
+                          class="sc-fKgHfm ffYtDl"
+                        >
+                          Sub cd 1
+                        </p>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+                >
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                  >
+                    <p
+                      class="sc-fKgHfm ffYtDl"
+                    >
+                      Cd 2
+                    </p>
+                  </div>
+                  <ul
+                    class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+                  >
+                    <li
+                      class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV hFMRa-d ecvVsP"
+                      >
+                        <p
+                          class="sc-fKgHfm ffYtDl"
+                        >
+                          Sub cd 2
+                        </p>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div
+            class="sc-bdnzMm sc-jSFiLV jUlYMz dxEusI"
+            id="strand-1-substrand-2"
+            style="scroll-margin-top: 16px;"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+            >
+              <h4
+                class="sc-hHEhZx krsA-DY"
+              >
+                Substrand 2
+              </h4>
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Sub strand description
+              </p>
+            </div>
+            <div
+              class="sc-bdnzMm sc-jSFiLV fDZzFM jtdiKs"
+            />
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+            >
+              <p
+                class="sc-fKgHfm kgqylV"
+                data-testid="sub-strand-statement"
+              >
+                Pupils should be taught how to...
+              </p>
+              <ul
+                class="sc-bdnzMm sc-jSFiLV sc-fiCWFp jKnkAY dxEusI cHIexT"
+              >
+                <li
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+                >
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                  >
+                    <p
+                      class="sc-fKgHfm ffYtDl"
+                    >
+                      Cd 3
+                    </p>
+                  </div>
+                  <ul
+                    class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+                  >
+                    <li
+                      class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV hFMRa-d ecvVsP"
+                      >
+                        <p
+                          class="sc-fKgHfm ffYtDl"
+                        >
+                          Sub cd 3
+                        </p>
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV sc-ByClc expQov eninBL kNRZxP"
+                        >
+                          <div
+                            class="sc-bdnzMm sc-jSFiLV sc-biHaCP jKnkAY kvyQcV bhfFLM"
+                          >
+                            <a
+                              aria-label="Additional information for Sub cd 3"
+                              class="sc-iJCTme dGLOGf sc-iNiODL fmgciH"
+                              href="#test/sub-content-descriptor/sub-cd-3"
+                            >
+                              <span
+                                class="sc-iCoJwv gVIhdG"
+                              >
+                                Additional information
+                              </span>
+                              <div
+                                class="sc-bdnzMm gNdEL"
+                              >
+                                <span
+                                  class="sc-bdnzMm fCsoRi sc-cxNJCM cwRemJ"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

@@ -1,0 +1,87 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ModalTagStrip > renders all tags 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jKnkAY hpJIRg"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+      >
+        <div
+          class="sc-bdnzMm jKnkAY"
+        >
+          Computing
+        </div>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+      >
+        <div
+          class="sc-bdnzMm jKnkAY"
+        >
+          Year 3
+        </div>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+      >
+        <div
+          class="sc-bdnzMm jKnkAY"
+        >
+          Key stage 2
+        </div>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+      >
+        <div
+          class="sc-bdnzMm jKnkAY"
+        >
+          Algorithms
+        </div>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+      >
+        <div
+          class="sc-bdnzMm jKnkAY"
+        >
+          Sorting
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`ModalTagStrip > renders nothing when no tags given 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jKnkAY hpJIRg"
+    />
+  </div>
+</body>
+`;
+
+exports[`ModalTagStrip > renders with only one tag 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jKnkAY hpJIRg"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+      >
+        <div
+          class="sc-bdnzMm jKnkAY"
+        >
+          Computing
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

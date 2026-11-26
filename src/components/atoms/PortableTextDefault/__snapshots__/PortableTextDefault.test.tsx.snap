@@ -1,0 +1,85 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PortableTextDefault > with em 1`] = `
+<body>
+  <div>
+    <p
+      class="sc-fKgHfm gUepkO"
+    >
+      hello
+      <em
+        class="sc-iCoJwv gVIhdG"
+      >
+        world
+      </em>
+    </p>
+  </div>
+</body>
+`;
+
+exports[`PortableTextDefault > with link 1`] = `
+<body>
+  <div>
+    <p
+      class="sc-fKgHfm gUepkO"
+    >
+      hello
+      <a
+        class="sc-iJCTme esfqKH sc-iNiODL fmgciH"
+        href="https://example.com"
+      >
+        <span
+          class="sc-iCoJwv gVIhdG"
+        >
+          world
+        </span>
+      </a>
+    </p>
+  </div>
+</body>
+`;
+
+exports[`PortableTextDefault > with math 1`] = `
+<body>
+  <div>
+    <p
+      class="sc-fKgHfm gUepkO"
+    >
+      hello
+      <span
+        aria-hidden="true"
+        class="math"
+      >
+        <svg
+          aria-hidden="true"
+        >
+          MOCK_MATH
+        </svg>
+      </span>
+      <span
+        class="sc-pNXYm LEogv"
+      >
+        x squared
+      </span>
+      world
+    </p>
+  </div>
+</body>
+`;
+
+exports[`PortableTextDefault > with strong 1`] = `
+<body>
+  <div>
+    <p
+      class="sc-fKgHfm gUepkO"
+    >
+      hello
+      <strong
+        class="sc-iCoJwv gVIhdG"
+      >
+        world
+      </strong>
+    </p>
+  </div>
+</body>
+`;

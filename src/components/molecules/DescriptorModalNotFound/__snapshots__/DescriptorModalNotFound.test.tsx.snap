@@ -1,0 +1,59 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`DescriptorModalNotFound > renders the NotFound content inside the descriptor modal shell 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm dtLcGU"
+    >
+      <div
+        class="sc-bdnzMm jKnkAY"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV eOWMjr jiDvWg"
+          >
+            <h1
+              class="sc-hHEhZx bVUyIu"
+            >
+              404
+            </h1>
+            <h2
+              class="sc-hHEhZx cNaUlr"
+            >
+              Page Not Found
+            </h2>
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY jiDvWg"
+            >
+              <p
+                class="sc-fKgHfm gUepkO"
+              >
+                If you entered a web address, check it is correct.
+              </p>
+              <p
+                class="sc-fKgHfm gUepkO"
+              >
+                You can 
+                <a
+                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH"
+                  href="/"
+                >
+                  <span
+                    class="sc-iCoJwv gVIhdG"
+                  >
+                    browse from the homepage
+                  </span>
+                </a>
+                 or use the menu above to find the information you need.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

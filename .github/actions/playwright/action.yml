@@ -1,0 +1,93 @@
+name: "Playwright"
+description: "Run Playwright tests and upload the HTML report"
+
+inputs:
+  base_url:
+    description: "The URL for Playwright to run against"
+    required: false
+    default: ""
+  test_command:
+    description: "pnpm script name to run (for example: test:e2e or test:a11y)"
+    required: false
+    default: "test:e2e"
+  artifact_name:
+    description: "Artifact name prefix for the Playwright report"
+    required: false
+    default: "playwright-report"
+  artifact_retention_days:
+    description: "Retention days for uploaded Playwright report"
+    required: false
+    default: "7"
+  branch_name:
+    description: "[optional] Branch name for report artifact naming"
+    required: false
+    default: ""
+
+runs:
+  using: "composite"
+  steps:
+    - name: Get installed Playwright version
+      id: playwright-version
+      shell: bash
+      run: |
+        PLAYWRIGHT_VERSION="$(node -p "require('./node_modules/@playwright/test/package.json').version")"
+        echo "version=${PLAYWRIGHT_VERSION}" >> "$GITHUB_OUTPUT"
+
+    - name: Cache Playwright browser
+      id: playwright-cache
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ~/.cache/ms-playwright
+        key: playwright-${{ runner.os }}-${{ runner.arch }}-chromium-${{ steps.playwright-version.outputs.version }}
+
+    # The Ubuntu package mirrors are occasionally unreachable from hosted
+    # runners (for example the Canonical DNS outage on 2026-11-11). That is
+    # outside our control, so rather than fail the job we skip the Playwright
+    # tests with a visible warning. The timeout stops apt retrying for 10-20
+    # minutes before giving up; a healthy install takes well under a minute.
+    - name: Install Playwright system dependencies
+      id: playwright-deps
+      continue-on-error: true
+      shell: bash
+      run: timeout --kill-after=30s 5m pnpm exec playwright install-deps chromium
+
+    - name: Warn that Playwright tests were skipped
+      if: steps.playwright-deps.outcome == 'failure'
+      shell: bash
+      run: |
+        message="Playwright system dependencies could not be installed (the Ubuntu package mirrors are probably unreachable), so '${{ inputs.test_command }}' was NOT run. Re-run this job once the mirrors are back."
+        echo "::warning title=Playwright tests skipped::${message}"
+        {
+          echo "### Playwright tests skipped"
+          echo ""
+          echo "${message}"
+        } >> "$GITHUB_STEP_SUMMARY"
+
+    - name: Install Playwright browser
+      if: steps.playwright-deps.outcome == 'success' && steps.playwright-cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: pnpm exec playwright install chromium
+
+    - name: Run Playwright tests
+      if: steps.playwright-deps.outcome == 'success'
+      shell: bash
+      run: |
+        if [[ -n "${{ inputs.base_url }}" ]]; then
+          export BASE_URL="${{ inputs.base_url }}"
+        fi
+        pnpm run ${{ inputs.test_command }}
+
+    - name: Build safe artifact suffix
+      if: ${{ inputs.branch_name != '' }}
+      shell: bash
+      run: |
+        safe_branch_name="$(printf '%s' "${{ inputs.branch_name }}" | tr '/\\:*?"<>|' '-')"
+        echo "PLAYWRIGHT_ARTIFACT_SUFFIX=-${safe_branch_name}" >> "$GITHUB_ENV"
+
+    - name: Upload Playwright report
+      if: ${{ always() && steps.playwright-deps.outcome == 'success' }}
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: ${{ inputs.artifact_name }}${{ env.PLAYWRIGHT_ARTIFACT_SUFFIX }}
+        path: playwright-report/
+        retention-days: ${{ inputs.artifact_retention_days }}

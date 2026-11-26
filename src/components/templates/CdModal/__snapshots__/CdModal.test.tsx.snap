@@ -1,0 +1,149 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CdModal > renders descriptor context, text, and non-statutory guidance 1`] = `
+<body>
+  <div>
+    <div
+      aria-label="Statement and guidance"
+      class="sc-bdnzMm sc-ByClc cbJUCE kKHZNT"
+      data-testid="modal-main-content"
+      role="region"
+      tabindex="0"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV iUtKgx jtdiKs"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV jKnkAY kShiep"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY hpJIRg"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+              >
+                <div
+                  class="sc-bdnzMm jKnkAY"
+                >
+                  Computing
+                </div>
+              </div>
+              <div
+                class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+              >
+                <div
+                  class="sc-bdnzMm jKnkAY"
+                >
+                  Key stage 2
+                </div>
+              </div>
+              <div
+                class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+              >
+                <div
+                  class="sc-bdnzMm jKnkAY"
+                >
+                  Programming
+                </div>
+              </div>
+              <div
+                class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+              >
+                <div
+                  class="sc-bdnzMm jKnkAY"
+                >
+                  Algorithms
+                </div>
+              </div>
+            </div>
+            <p
+              class="sc-fKgHfm ffYtDl"
+            >
+              Use sequence in programs
+            </p>
+          </div>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV jKnkAY jiDvWg"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV dzDFns hvZPyC"
+          >
+            <h6
+              class="sc-hHEhZx hVgFrU"
+            >
+              Non-statutory guidance
+            </h6>
+            <p
+              class="sc-fKgHfm ffYtDl"
+            >
+              Include unplugged examples before coding.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`CdModal > renders not found content when descriptor data is missing 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm dtLcGU"
+    >
+      <div
+        class="sc-bdnzMm jKnkAY"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV eOWMjr jiDvWg"
+          >
+            <h1
+              class="sc-hHEhZx bVUyIu"
+            >
+              404
+            </h1>
+            <h2
+              class="sc-hHEhZx cNaUlr"
+            >
+              Page Not Found
+            </h2>
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY jiDvWg"
+            >
+              <p
+                class="sc-fKgHfm gUepkO"
+              >
+                If you entered a web address, check it is correct.
+              </p>
+              <p
+                class="sc-fKgHfm gUepkO"
+              >
+                You can 
+                <a
+                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH"
+                  href="/"
+                >
+                  <span
+                    class="sc-iCoJwv gVIhdG"
+                  >
+                    browse from the homepage
+                  </span>
+                </a>
+                 or use the menu above to find the information you need.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

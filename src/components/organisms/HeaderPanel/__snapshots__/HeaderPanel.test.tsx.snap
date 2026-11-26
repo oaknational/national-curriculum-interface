@@ -1,0 +1,111 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`HeaderPanel > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm iwyEGI"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm sc-cTJkAb jKnkAY ffCxDs"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV sc-jNnmvK jKnkAY jtdiKs cwMFBi"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV feemmq dxEusI"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV jKnkAY ePhYsT"
+              >
+                <h1
+                  class="sc-hHEhZx uFFOT"
+                >
+                  The draft national curriculum in England
+                </h1>
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY hvZPyC"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    From: 
+                    <a
+                      class="sc-iJCTme esfqKH sc-iNiODL fmgciH"
+                      href="https://www.gov.uk/government/organisations/department-for-education/about"
+                      rel="noreferrer"
+                      target="_blank"
+                    >
+                      <span
+                        class="sc-iCoJwv gVIhdG"
+                      >
+                        Department for Education
+                        <span
+                          class="sc-pNXYm LEogv"
+                        >
+                           (opens in a new tab)
+                        </span>
+                      </span>
+                    </a>
+                  </p>
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    Published: 30th November 2026
+                  </p>
+                </div>
+              </div>
+              <div
+                class="sc-bdnzMm sc-jSFiLV bpePPF XVpVT"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV kiLKTv jiDvWg"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    The subject programmes of study that are part of the national curriculum can be found below.
+                  </p>
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    View the
+                     
+                    <a
+                      class="sc-iJCTme esfqKH sc-iNiODL fmgciH"
+                      href="https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child"
+                      rel="noreferrer"
+                      target="_blank"
+                    >
+                      <span
+                        class="sc-iCoJwv gVIhdG"
+                      >
+                        national curriculum framework
+                        <span
+                          class="sc-pNXYm LEogv"
+                        >
+                           (opens in a new tab)
+                        </span>
+                      </span>
+                    </a>
+                     
+                    that sits above the programmes of study, including the aims, overarching structure of the programmes of study and other requirements.
+                  </p>
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    As this is a prototype, some features that we expect the final version to have are not yet featured in this tool.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

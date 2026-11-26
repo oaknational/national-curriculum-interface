@@ -1,0 +1,28 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PolicyList > matches snapshot 1`] = `
+<body>
+  <div>
+    <ul
+      aria-labelledby="cookies-heading"
+      class="sc-iwajGE cNufhH"
+    >
+      <li
+        class="sc-dlMAwk jKopMy"
+      >
+        Strictly necessary
+      </li>
+      <li
+        class="sc-dlMAwk jKopMy"
+      >
+        Statistics
+      </li>
+      <li
+        class="sc-dlMAwk huOkZW"
+      >
+        Marketing
+      </li>
+    </ul>
+  </div>
+</body>
+`;

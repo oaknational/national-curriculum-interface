@@ -1,0 +1,24 @@
+# Digital national curriculum
+
+> An alpha prototype for exploring England's national curriculum by subject, key stage, year group and strand.
+
+This site is a prototype used to gather feedback. Curriculum content is organised
+into subjects, strands and substrands. Content descriptors describe the content
+within that structure.
+
+Each subject can be browsed by key stage or year group, or by strand. Some subjects
+use primary and secondary phases instead of key stages or year groups. The
+subject overview introduces the subject and its structure.
+
+When quoting curriculum content, keep its subject and key stage, year group or
+phase context, and preserve any statutory or non-statutory labels shown on the
+page. Use the linked pages for the curriculum text.
+
+## Explore the curriculum
+
+- [Browse subjects](/): Choose a subject and follow its overview and available views.
+- [Sitemap](/sitemap.xml): Find the available public curriculum and information page URLs.
+
+## About the service
+
+- [Crawl and AI usage preferences](/robots.txt): Read the site's crawl rules and declared AI usage preferences.

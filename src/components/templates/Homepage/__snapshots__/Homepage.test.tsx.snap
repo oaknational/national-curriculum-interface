@@ -1,0 +1,959 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Homepage > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm iwyEGI"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm sc-cTJkAb jKnkAY ffCxDs"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV sc-jNnmvK jKnkAY jtdiKs cwMFBi"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV feemmq dxEusI"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV jKnkAY ePhYsT"
+              >
+                <h1
+                  class="sc-hHEhZx uFFOT"
+                >
+                  The draft national curriculum in England
+                </h1>
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY hvZPyC"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    From: 
+                    <a
+                      class="sc-iJCTme esfqKH sc-iNiODL fmgciH"
+                      href="https://www.gov.uk/government/organisations/department-for-education/about"
+                      rel="noreferrer"
+                      target="_blank"
+                    >
+                      <span
+                        class="sc-iCoJwv gVIhdG"
+                      >
+                        Department for Education
+                        <span
+                          class="sc-pNXYm LEogv"
+                        >
+                           (opens in a new tab)
+                        </span>
+                      </span>
+                    </a>
+                  </p>
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    Published: 30th November 2026
+                  </p>
+                </div>
+              </div>
+              <div
+                class="sc-bdnzMm sc-jSFiLV bpePPF XVpVT"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV kiLKTv jiDvWg"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    The subject programmes of study that are part of the national curriculum can be found below.
+                  </p>
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    View the
+                     
+                    <a
+                      class="sc-iJCTme esfqKH sc-iNiODL fmgciH"
+                      href="https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child"
+                      rel="noreferrer"
+                      target="_blank"
+                    >
+                      <span
+                        class="sc-iCoJwv gVIhdG"
+                      >
+                        national curriculum framework
+                        <span
+                          class="sc-pNXYm LEogv"
+                        >
+                           (opens in a new tab)
+                        </span>
+                      </span>
+                    </a>
+                     
+                    that sits above the programmes of study, including the aims, overarching structure of the programmes of study and other requirements.
+                  </p>
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    As this is a prototype, some features that we expect the final version to have are not yet featured in this tool.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="sc-bdnzMm jKnkAY"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV hmKnNf dxEusI"
+        >
+          <h2
+            class="sc-hHEhZx Weeea"
+            id="subject-selector-heading"
+          >
+            Select a subject
+          </h2>
+          <p
+            class="sc-fKgHfm hmDjvk"
+          >
+            To view the national curriculum
+          </p>
+          <nav
+            aria-labelledby="subject-selector-heading"
+            class="sc-bdnzMm sc-jSFiLV hJkHRU jiDvWg"
+          >
+            <ul
+              class="sc-iwajGE iUPQBj"
+            >
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/art-and-design/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Art and design — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Art and design
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/citizenship/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Citizenship — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Citizenship
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/computing/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Computing — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Computing
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/design-and-technology/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Design and technology — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Design and technology
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                  <ul
+                    class="sc-iwajGE iUPQBj"
+                  >
+                    <li
+                      class="sc-dlMAwk jNteNA"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV jKnkAY cTuOkC"
+                      >
+                        <div
+                          aria-hidden="true"
+                          style="width: 28px; height: 28px; flex-shrink: 0;"
+                        >
+                          <svg
+                            fill="none"
+                            style="width: 100%; height: 100%;"
+                            viewBox="0 0 40 40"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M23.333 35.0001L20.958 32.6251L26.958 26.6667H8.33301V6.66675H11.6663V23.3334H26.958L20.958 17.3334L23.2913 14.9584L33.333 25.0001L23.333 35.0001Z"
+                              fill="#575757"
+                            />
+                          </svg>
+                        </div>
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY hYKYZP"
+                        >
+                          <div
+                            class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                          >
+                            <a
+                              href="/subjects/cooking-and-nutrition/by-keystage/overview"
+                              style="display: block; width: 100%;"
+                              title="Cooking and nutrition — view subject"
+                            >
+                              <div
+                                class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                              >
+                                <p
+                                  class="sc-fKgHfm dXPhow"
+                                >
+                                  Cooking and nutrition
+                                </p>
+                                <span
+                                  class="sc-bdnzMm icydNQ"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/english/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="English — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          English
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                  <ul
+                    class="sc-iwajGE iUPQBj"
+                  >
+                    <li
+                      class="sc-dlMAwk jNteNA"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV jKnkAY cTuOkC"
+                      >
+                        <div
+                          aria-hidden="true"
+                          style="width: 28px; height: 28px; flex-shrink: 0;"
+                        >
+                          <svg
+                            fill="none"
+                            style="width: 100%; height: 100%;"
+                            viewBox="0 0 40 40"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M23.333 35.0001L20.958 32.6251L26.958 26.6667H8.33301V6.66675H11.6663V23.3334H26.958L20.958 17.3334L23.2913 14.9584L33.333 25.0001L23.333 35.0001Z"
+                              fill="#575757"
+                            />
+                          </svg>
+                        </div>
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY hYKYZP"
+                        >
+                          <div
+                            class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                          >
+                            <a
+                              href="/subjects/drama/by-keystage/overview"
+                              style="display: block; width: 100%;"
+                              title="Drama — view subject"
+                            >
+                              <div
+                                class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                              >
+                                <p
+                                  class="sc-fKgHfm dXPhow"
+                                >
+                                  Drama
+                                </p>
+                                <span
+                                  class="sc-bdnzMm icydNQ"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/geography/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Geography — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Geography
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/history/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="History — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          History
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/languages/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Languages — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Languages
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/mathematics/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Mathematics — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Mathematics
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/music/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Music — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Music
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/physical-education/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Physical education — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Physical education
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+                >
+                  <div
+                    class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                  >
+                    <a
+                      href="/subjects/relationships,-sex-and-health-education/by-keystage/overview"
+                      style="display: block; width: 100%;"
+                      title="Relationships, sex and health education — view subject"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                      >
+                        <p
+                          class="sc-fKgHfm dXPhow"
+                        >
+                          Relationships, sex and health education
+                        </p>
+                        <span
+                          class="sc-bdnzMm icydNQ"
+                        >
+                          <img
+                            alt=""
+                            class="sc-gtsusp cgdDeM"
+                            data-nimg="fill"
+                            decoding="async"
+                            loading="lazy"
+                            src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                            style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                          />
+                        </span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-dlMAwk jNteNA"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV hpfRIW jiDvWg"
+                >
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV jKnkAY hvZPyC"
+                  >
+                    <h3
+                      class="sc-hHEhZx hXNboQ"
+                      id="subject-selector-sciences-heading"
+                    >
+                      The sciences
+                    </h3>
+                    <p
+                      class="sc-fKgHfm UdJhe"
+                    >
+                      The science curriculum is organised into three subjects.
+                    </p>
+                  </div>
+                  <ul
+                    aria-labelledby="subject-selector-sciences-heading"
+                    class="sc-iwajGE iUPQBj"
+                  >
+                    <li
+                      class="sc-dlMAwk jNteNA"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV jKnkAY cTuOkC"
+                      >
+                        <div
+                          aria-hidden="true"
+                          style="width: 28px; height: 28px; flex-shrink: 0;"
+                        >
+                          <svg
+                            fill="none"
+                            style="width: 100%; height: 100%;"
+                            viewBox="0 0 40 40"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M23.333 35.0001L20.958 32.6251L26.958 26.6667H8.33301V6.66675H11.6663V23.3334H26.958L20.958 17.3334L23.2913 14.9584L33.333 25.0001L23.333 35.0001Z"
+                              fill="#575757"
+                            />
+                          </svg>
+                        </div>
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY hYKYZP"
+                        >
+                          <div
+                            class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                          >
+                            <a
+                              href="/subjects/biology/by-keystage/overview"
+                              style="display: block; width: 100%;"
+                              title="Biology — view subject"
+                            >
+                              <div
+                                class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                              >
+                                <p
+                                  class="sc-fKgHfm dXPhow"
+                                >
+                                  Biology
+                                </p>
+                                <span
+                                  class="sc-bdnzMm icydNQ"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    <li
+                      class="sc-dlMAwk jNteNA"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV jKnkAY cTuOkC"
+                      >
+                        <div
+                          aria-hidden="true"
+                          style="width: 28px; height: 28px; flex-shrink: 0;"
+                        >
+                          <svg
+                            fill="none"
+                            style="width: 100%; height: 100%;"
+                            viewBox="0 0 40 40"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M23.333 35.0001L20.958 32.6251L26.958 26.6667H8.33301V6.66675H11.6663V23.3334H26.958L20.958 17.3334L23.2913 14.9584L33.333 25.0001L23.333 35.0001Z"
+                              fill="#575757"
+                            />
+                          </svg>
+                        </div>
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY hYKYZP"
+                        >
+                          <div
+                            class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                          >
+                            <a
+                              href="/subjects/chemistry/by-keystage/overview"
+                              style="display: block; width: 100%;"
+                              title="Chemistry — view subject"
+                            >
+                              <div
+                                class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                              >
+                                <p
+                                  class="sc-fKgHfm dXPhow"
+                                >
+                                  Chemistry
+                                </p>
+                                <span
+                                  class="sc-bdnzMm icydNQ"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    <li
+                      class="sc-dlMAwk jNteNA"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV jKnkAY cTuOkC"
+                      >
+                        <div
+                          aria-hidden="true"
+                          style="width: 28px; height: 28px; flex-shrink: 0;"
+                        >
+                          <svg
+                            fill="none"
+                            style="width: 100%; height: 100%;"
+                            viewBox="0 0 40 40"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M23.333 35.0001L20.958 32.6251L26.958 26.6667H8.33301V6.66675H11.6663V23.3334H26.958L20.958 17.3334L23.2913 14.9584L33.333 25.0001L23.333 35.0001Z"
+                              fill="#575757"
+                            />
+                          </svg>
+                        </div>
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY hYKYZP"
+                        >
+                          <div
+                            class="sc-bdnzMm sc-iTVJXa YiTmG jyIUxW"
+                          >
+                            <a
+                              href="/subjects/physics/by-keystage/overview"
+                              style="display: block; width: 100%;"
+                              title="Physics — view subject"
+                            >
+                              <div
+                                class="sc-bdnzMm sc-jSFiLV sc-bTJRnj bHxszW ynGdk eaOHOc"
+                              >
+                                <p
+                                  class="sc-fKgHfm dXPhow"
+                                >
+                                  Physics
+                                </p>
+                                <span
+                                  class="sc-bdnzMm icydNQ"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707149070/icons/fv0z57zerrioft52dd9n.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

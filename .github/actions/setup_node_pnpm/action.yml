@@ -1,0 +1,32 @@
+name: "Setup Node and pnpm"
+description: "Set up pnpm, set up Node.js, and install dependencies"
+
+inputs:
+  node_version_file:
+    description: "Path to the package.json containing the required Node version range"
+    required: false
+    default: "package.json"
+  node_cache:
+    description: "Package manager cache target for setup-node"
+    required: false
+    default: "pnpm"
+  install_args:
+    description: "Arguments passed to pnpm install"
+    required: false
+    default: "--frozen-lockfile"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Setup pnpm
+      uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+    - name: Setup Node
+      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      with:
+        node-version-file: ${{ inputs.node_version_file }}
+        cache: ${{ inputs.node_cache }}
+
+    - name: Install dependencies
+      shell: bash
+      run: pnpm install ${{ inputs.install_args }}

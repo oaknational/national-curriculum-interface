@@ -1,0 +1,34 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SkipLink > renders correctly when open 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-dIqZL jxXwUy jWgjrS"
+    >
+      <div
+        class="sc-bdnzMm fbWont grey-shadow"
+      />
+      <div
+        class="sc-bdnzMm fbWont yellow-shadow"
+      />
+      <a
+        class="sc-fujAuS sc-iqA-dsV epAYIH eDukVU internal-button"
+        data-testid="skip-link"
+        href="#content"
+        style="position: absolute; left: -10000px;"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV jKnkAY imgLOm"
+        >
+          <span
+            class="sc-iCoJwv elWrds"
+          >
+            TEST
+          </span>
+        </div>
+      </a>
+    </div>
+  </div>
+</body>
+`;

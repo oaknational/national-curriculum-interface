@@ -1,0 +1,7 @@
+#!/bin/sh
+
+git diff-index --quiet HEAD -- || (echo "pre-push: uncommitted changes — commit or stash before pushing" && exit 1)
+
+echo "pre-push: running lint..." && pnpm lint || (echo "pre-push: lint failed" && exit 1)
+echo "pre-push: running type-check..." && pnpm type-check || (echo "pre-push: type-check failed" && exit 1)
+echo "pre-push: running tests..." && pnpm test || (echo "pre-push: tests failed" && exit 1)

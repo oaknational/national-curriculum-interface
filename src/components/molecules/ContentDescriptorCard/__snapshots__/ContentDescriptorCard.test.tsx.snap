@@ -1,0 +1,78 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ContentDescriptorCard > content-descriptor pathSegment > renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+    >
+      <p
+        class="sc-fKgHfm ffYtDl"
+      >
+        Testing content descriptor
+      </p>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`ContentDescriptorCard > content-descriptor pathSegment > without bottom border 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV hFMRa-d ecvVsP"
+    >
+      <p
+        class="sc-fKgHfm ffYtDl"
+      >
+        Testing content descriptor
+      </p>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`ContentDescriptorCard > sub-content-descriptor pathSegment > renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+    >
+      <p
+        class="sc-fKgHfm ffYtDl"
+      >
+        Testing sub content descriptor
+      </p>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`ContentDescriptorCard > sub-content-descriptor pathSegment > with higher 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV dAxXKh cTuOkC"
+        >
+          <div
+            class="sc-bdnzMm jKnkAY"
+          >
+            Higher
+          </div>
+        </div>
+      </div>
+      <p
+        class="sc-fKgHfm ffYtDl"
+      >
+        Testing sub content descriptor
+      </p>
+    </div>
+  </div>
+</body>
+`;

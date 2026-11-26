@@ -1,0 +1,90 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Overview > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV fGLKqp bIebSj"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+        id="rationale"
+        style="scroll-margin-top: 16px;"
+      >
+        <h3
+          class="sc-hHEhZx cXNbFk"
+        >
+          Rationale
+        </h3>
+        <div
+          class="sc-bdnzMm sc-jSFiLV jKnkAY dfvSmk"
+        >
+          <p
+            class="sc-fKgHfm ffYtDl"
+          >
+            Test rationale
+          </p>
+        </div>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+        id="aims"
+        style="scroll-margin-top: 16px;"
+      >
+        <h3
+          class="sc-hHEhZx cXNbFk"
+        >
+          Aims
+        </h3>
+        <p
+          class="sc-fKgHfm kcueHv"
+        >
+          The national curriculum for mathematics aims to ensure that all pupils:
+        </p>
+        <ul
+          class="sc-iwajGE kQIojD"
+        >
+          <li
+            class="sc-dlMAwk fanuLc"
+          >
+            <p
+              class="sc-fKgHfm ffYtDl"
+            >
+              Test aim 1
+            </p>
+          </li>
+          <li
+            class="sc-dlMAwk fanuLc"
+          >
+            <p
+              class="sc-fKgHfm ffYtDl"
+            >
+              Test aim 2
+            </p>
+          </li>
+        </ul>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+        id="tools-and-datasets"
+        style="scroll-margin-top: 16px;"
+      >
+        <h3
+          class="sc-hHEhZx cXNbFk"
+        >
+          Technological tools and data sets
+        </h3>
+        <div
+          class="sc-bdnzMm sc-jSFiLV jKnkAY dfvSmk"
+        >
+          <p
+            class="sc-fKgHfm ffYtDl"
+          >
+            Test tools and data sets
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

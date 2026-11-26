@@ -1,0 +1,572 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SideNavLayout > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV cNHhLI jtdiKs"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV fqpTub dxEusI"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV dGVFvp dxEusI"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV qIZMZ hPOPmB"
+            >
+              <h2
+                class="sc-hHEhZx hblzyn"
+              >
+                cooking
+              </h2>
+            </div>
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV hjeear fPQTUb"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY fBpmoS"
+                >
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV bkuvnf dxEusI"
+                    style="top: 56px; max-height: calc(100vh - 56px); padding: 5px;"
+                  >
+                    <div
+                      class="sc-bdnzMm sc-jSFiLV jKnkAY dRhvAv"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV dTkas jiDvWg"
+                      >
+                        <span
+                          class="sc-iCoJwv cmDgVA"
+                          id="_r_0_"
+                        >
+                          Primary
+                        </span>
+                        <nav
+                          aria-labelledby="_r_0_"
+                          class="sc-bdnzMm jKnkAY"
+                          data-testid="side-menu-nav"
+                        >
+                          <ul
+                            class="sc-iwajGE keudcE"
+                          >
+                            <li
+                              class="sc-dlMAwk JiMfI"
+                            >
+                              <a
+                                class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+                                href="#year1"
+                              >
+                                <div
+                                  class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+                                >
+                                  <span
+                                    class="sc-iCoJwv bysdme"
+                                  >
+                                    Year 1
+                                  </span>
+                                </div>
+                                <span
+                                  class="sc-bdnzMm UTusV"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </a>
+                              <div
+                                class="sc-bdnzMm dDbAMh"
+                              >
+                                <a
+                                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-hQYpHy kvJBzt"
+                                  href="#year1"
+                                >
+                                  <span
+                                    class="sc-iCoJwv gVIhdG"
+                                  >
+                                    Year 1
+                                  </span>
+                                </a>
+                              </div>
+                            </li>
+                            <li
+                              class="sc-dlMAwk JiMfI"
+                            >
+                              <a
+                                class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+                                href="#year2"
+                              >
+                                <div
+                                  class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+                                >
+                                  <span
+                                    class="sc-iCoJwv bysdme"
+                                  >
+                                    Year 2
+                                  </span>
+                                </div>
+                                <span
+                                  class="sc-bdnzMm UTusV"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </a>
+                              <div
+                                class="sc-bdnzMm dDbAMh"
+                              >
+                                <a
+                                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-hQYpHy kvJBzt"
+                                  href="#year2"
+                                >
+                                  <span
+                                    class="sc-iCoJwv gVIhdG"
+                                  >
+                                    Year 2
+                                  </span>
+                                </a>
+                              </div>
+                            </li>
+                            <li
+                              class="sc-dlMAwk JiMfI"
+                            >
+                              <a
+                                class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+                                href="#year3"
+                              >
+                                <div
+                                  class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+                                >
+                                  <span
+                                    class="sc-iCoJwv bysdme"
+                                  >
+                                    Year 3
+                                  </span>
+                                </div>
+                                <span
+                                  class="sc-bdnzMm UTusV"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </a>
+                              <div
+                                class="sc-bdnzMm dDbAMh"
+                              >
+                                <a
+                                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-hQYpHy kvJBzt"
+                                  href="#year3"
+                                >
+                                  <span
+                                    class="sc-iCoJwv gVIhdG"
+                                  >
+                                    Year 3
+                                  </span>
+                                </a>
+                              </div>
+                            </li>
+                          </ul>
+                        </nav>
+                      </div>
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV dTkas jiDvWg"
+                      >
+                        <span
+                          class="sc-iCoJwv cmDgVA"
+                          id="_r_1_"
+                        >
+                          Secondary
+                        </span>
+                        <nav
+                          aria-labelledby="_r_1_"
+                          class="sc-bdnzMm jKnkAY"
+                          data-testid="side-menu-nav"
+                        >
+                          <ul
+                            class="sc-iwajGE keudcE"
+                          >
+                            <li
+                              class="sc-dlMAwk JiMfI"
+                            >
+                              <a
+                                class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+                                href="#ks1"
+                              >
+                                <div
+                                  class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+                                >
+                                  <span
+                                    class="sc-iCoJwv bysdme"
+                                  >
+                                    Keystage 1
+                                  </span>
+                                </div>
+                                <span
+                                  class="sc-bdnzMm UTusV"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </a>
+                              <div
+                                class="sc-bdnzMm dDbAMh"
+                              >
+                                <a
+                                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-hQYpHy kvJBzt"
+                                  href="#ks1"
+                                >
+                                  <span
+                                    class="sc-iCoJwv gVIhdG"
+                                  >
+                                    Keystage 1
+                                  </span>
+                                </a>
+                              </div>
+                            </li>
+                          </ul>
+                        </nav>
+                      </div>
+                    </div>
+                    <div
+                      class="sc-bdnzMm jcJPnY"
+                    />
+                    <a
+                      href="/subjects/computing/by-strand/overview"
+                    >
+                      View by strands
+                    </a>
+                  </div>
+                </div>
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY hYKYZP"
+                >
+                  <div
+                    class="sc-bdnzMm lamvGI"
+                  >
+                    placeholder
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`SideNavLayout > matches snapshot without a title 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV cNHhLI jtdiKs"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV dNURrF dxEusI"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV dGVFvp dxEusI"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV gqcuki fPQTUb"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY fBpmoS"
+                >
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV bkuvnf dxEusI"
+                    style="top: 56px; max-height: calc(100vh - 56px); padding: 5px;"
+                  >
+                    <div
+                      class="sc-bdnzMm sc-jSFiLV jKnkAY dRhvAv"
+                    >
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV dTkas jiDvWg"
+                      >
+                        <span
+                          class="sc-iCoJwv cmDgVA"
+                          id="_r_2_"
+                        >
+                          Primary
+                        </span>
+                        <nav
+                          aria-labelledby="_r_2_"
+                          class="sc-bdnzMm jKnkAY"
+                          data-testid="side-menu-nav"
+                        >
+                          <ul
+                            class="sc-iwajGE keudcE"
+                          >
+                            <li
+                              class="sc-dlMAwk JiMfI"
+                            >
+                              <a
+                                class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+                                href="#year1"
+                              >
+                                <div
+                                  class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+                                >
+                                  <span
+                                    class="sc-iCoJwv bysdme"
+                                  >
+                                    Year 1
+                                  </span>
+                                </div>
+                                <span
+                                  class="sc-bdnzMm UTusV"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </a>
+                              <div
+                                class="sc-bdnzMm dDbAMh"
+                              >
+                                <a
+                                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-hQYpHy kvJBzt"
+                                  href="#year1"
+                                >
+                                  <span
+                                    class="sc-iCoJwv gVIhdG"
+                                  >
+                                    Year 1
+                                  </span>
+                                </a>
+                              </div>
+                            </li>
+                            <li
+                              class="sc-dlMAwk JiMfI"
+                            >
+                              <a
+                                class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+                                href="#year2"
+                              >
+                                <div
+                                  class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+                                >
+                                  <span
+                                    class="sc-iCoJwv bysdme"
+                                  >
+                                    Year 2
+                                  </span>
+                                </div>
+                                <span
+                                  class="sc-bdnzMm UTusV"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </a>
+                              <div
+                                class="sc-bdnzMm dDbAMh"
+                              >
+                                <a
+                                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-hQYpHy kvJBzt"
+                                  href="#year2"
+                                >
+                                  <span
+                                    class="sc-iCoJwv gVIhdG"
+                                  >
+                                    Year 2
+                                  </span>
+                                </a>
+                              </div>
+                            </li>
+                            <li
+                              class="sc-dlMAwk JiMfI"
+                            >
+                              <a
+                                class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+                                href="#year3"
+                              >
+                                <div
+                                  class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+                                >
+                                  <span
+                                    class="sc-iCoJwv bysdme"
+                                  >
+                                    Year 3
+                                  </span>
+                                </div>
+                                <span
+                                  class="sc-bdnzMm UTusV"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </a>
+                              <div
+                                class="sc-bdnzMm dDbAMh"
+                              >
+                                <a
+                                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-hQYpHy kvJBzt"
+                                  href="#year3"
+                                >
+                                  <span
+                                    class="sc-iCoJwv gVIhdG"
+                                  >
+                                    Year 3
+                                  </span>
+                                </a>
+                              </div>
+                            </li>
+                          </ul>
+                        </nav>
+                      </div>
+                      <div
+                        class="sc-bdnzMm sc-jSFiLV dTkas jiDvWg"
+                      >
+                        <span
+                          class="sc-iCoJwv cmDgVA"
+                          id="_r_3_"
+                        >
+                          Secondary
+                        </span>
+                        <nav
+                          aria-labelledby="_r_3_"
+                          class="sc-bdnzMm jKnkAY"
+                          data-testid="side-menu-nav"
+                        >
+                          <ul
+                            class="sc-iwajGE keudcE"
+                          >
+                            <li
+                              class="sc-dlMAwk JiMfI"
+                            >
+                              <a
+                                class="sc-EhWEN cPQBUR sc-dwxWWy cBQYmV"
+                                href="#ks1"
+                              >
+                                <div
+                                  class="sc-bdnzMm sc-jSFiLV jKnkAY hhDGiT"
+                                >
+                                  <span
+                                    class="sc-iCoJwv bysdme"
+                                  >
+                                    Keystage 1
+                                  </span>
+                                </div>
+                                <span
+                                  class="sc-bdnzMm UTusV"
+                                >
+                                  <img
+                                    alt=""
+                                    class="sc-gtsusp cgdDeM"
+                                    data-nimg="fill"
+                                    decoding="async"
+                                    loading="lazy"
+                                    src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                                    style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                                  />
+                                </span>
+                              </a>
+                              <div
+                                class="sc-bdnzMm dDbAMh"
+                              >
+                                <a
+                                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-hQYpHy kvJBzt"
+                                  href="#ks1"
+                                >
+                                  <span
+                                    class="sc-iCoJwv gVIhdG"
+                                  >
+                                    Keystage 1
+                                  </span>
+                                </a>
+                              </div>
+                            </li>
+                          </ul>
+                        </nav>
+                      </div>
+                    </div>
+                    <div
+                      class="sc-bdnzMm jcJPnY"
+                    />
+                    <a
+                      href="/subjects/computing/by-strand/overview"
+                    >
+                      View by strands
+                    </a>
+                  </div>
+                </div>
+                <div
+                  class="sc-bdnzMm sc-jSFiLV jKnkAY hYKYZP"
+                >
+                  <div
+                    class="sc-bdnzMm lamvGI"
+                  >
+                    placeholder
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

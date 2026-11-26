@@ -1,0 +1,96 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`HistoryContentDescriptorCard > renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV iAYPMV ePhYsT"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY eskhYu"
+      >
+        <p
+          class="sc-fKgHfm ffYtDl"
+        >
+          Testing history content descriptor
+        </p>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV hGpqDc feMNTo"
+        data-testid="oak-inline-banner"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV dcgCHr bMyPQl"
+        >
+          <div
+            class="sc-bdnzMm jKnkAY"
+          >
+            <span
+              class="sc-bdnzMm fCsoRi"
+              data-testid="inline-banner-icon"
+            >
+              <img
+                alt=""
+                class="sc-gtsusp kLhrfN"
+                data-nimg="fill"
+                decoding="async"
+                loading="lazy"
+                src="https://res.cloudinary.com/oak-web-application/image/upload/v1709052869/icons/Icon_Info_vsx3xi.svg"
+                style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+              />
+            </span>
+          </div>
+          <div
+            class="sc-bdnzMm sc-jSFiLV jBHCIb imjLXB"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV jBHCIb hMmmLc"
+            >
+              <div
+                class="sc-bdnzMm Hznjb"
+                data-testid="inline-banner-message"
+              >
+                The non-statutory guidance illustrates the type of content which could be used to meet the statutory requirements. No minimum amount of content is prescribed. In determining what and how much content to teach, teachers should ensure that they select sufficient content to secure a coherent understanding of the period and themes specified in each of the statutory content descriptors. This is best achieved by teaching some content in depth, using this to illuminate or prepare for broader stories and overview.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY hvZPyC"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV dAxXKh cTuOkC"
+          >
+            <div
+              class="sc-bdnzMm jKnkAY"
+            >
+              Non-statutory
+            </div>
+          </div>
+        </div>
+        <ul
+          class="sc-iwajGE sc-biHaCP djtrdw lRkef"
+        >
+          <li
+            class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV jkqa-Dd ecvVsP"
+            >
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Testing history sub content descriptor
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+`;

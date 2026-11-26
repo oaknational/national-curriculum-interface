@@ -1,0 +1,12 @@
+# Node files
+node_modules
+pnpm-lock.yaml
+
+# Generated files
+.next
+next-env.d.ts
+out
+storybook-static
+
+# Test coverage
+coverage

@@ -1,0 +1,51 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ScrollIndicator > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      aria-hidden="true"
+      class="sc-bdnzMm sc-jSFiLV jKnkAY jnwpkW"
+      data-testid="scroll-indicator"
+    >
+      <svg
+        aria-hidden="true"
+        fill="none"
+        height="8"
+        style="flex-shrink: 0; transform: scaleX(-1);"
+        viewBox="0 0 6 8"
+        width="6"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M0 7.1992V0.600219C0 0.116222 0.543588 -0.168592 0.941527 0.106904L5.34084 3.15259C5.67014 3.38056 5.68789 3.86101 5.37632 4.11267L0.977002 7.66596C0.584602 7.9829 0 7.7036 0 7.1992Z"
+          fill="#808080"
+        />
+      </svg>
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY hYKYZP"
+      >
+        <div
+          class="sc-bdnzMm sc-bTJRnj dgnQkH eUKyik"
+          data-testid="scroll-indicator-thumb"
+          style="left: 0%; transform: translateX(-0%);"
+        />
+      </div>
+      <svg
+        aria-hidden="true"
+        fill="none"
+        height="8"
+        style="flex-shrink: 0;"
+        viewBox="0 0 6 8"
+        width="6"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M0 7.1992V0.600219C0 0.116222 0.543588 -0.168592 0.941527 0.106904L5.34084 3.15259C5.67014 3.38056 5.68789 3.86101 5.37632 4.11267L0.977002 7.66596C0.584602 7.9829 0 7.7036 0 7.1992Z"
+          fill="#808080"
+        />
+      </svg>
+    </div>
+  </div>
+</body>
+`;

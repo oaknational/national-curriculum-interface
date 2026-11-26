@@ -1,0 +1,199 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PhonicsTable > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-hQYpHy gLikja gXjYUZ"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY hvZPyC"
+      >
+        <div
+          class="sc-bdnzMm cwPKwE"
+        >
+          <div
+            aria-label="Vowels phonics table"
+            class="sc-bdnzMm sc-fTFNpJ cVSpox bdLxtz"
+            role="region"
+            tabindex="0"
+          >
+            <div
+              class="sc-bdnzMm eLeBQV"
+            >
+              <div
+                class="sc-bdnzMm eEvLFq"
+              >
+                <table
+                  class="sc-bdnzMm sc-biHaCP iqKxhp btLije"
+                >
+                  <thead>
+                    <tr
+                      class="sc-bdnzMm hSYsux"
+                    >
+                      <th
+                        class="sc-bdnzMm sc-hfVyXe cWKQqx jHKOFK"
+                        scope="col"
+                      >
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+                        >
+                          <span
+                            class="sc-iCoJwv gVIhdG"
+                          >
+                            Sound/Phoneme
+                          </span>
+                          <span
+                            class="sc-iCoJwv eBmArF"
+                          >
+                            The international phonetic alphabet (IPA) symbols are non-statutory guidance only
+                          </span>
+                        </div>
+                      </th>
+                      <th
+                        class="sc-bdnzMm sc-hfVyXe cWKQqx jHKOFK"
+                        scope="col"
+                      >
+                        French
+                      </th>
+                      <th
+                        class="sc-bdnzMm sc-hfVyXe cWKQqx jHKOFK"
+                        scope="col"
+                      >
+                        Spanish
+                      </th>
+                      <th
+                        class="sc-bdnzMm sc-hfVyXe cWKQqx jHKOFK"
+                        scope="col"
+                      >
+                        German
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr
+                      class="sc-bdnzMm cNHhLI"
+                    >
+                      <th
+                        class="sc-bdnzMm cjtGPa"
+                        scope="row"
+                      >
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+                        >
+                          <span
+                            class="sc-iCoJwv gVIhdG"
+                          >
+                            /i/
+                          </span>
+                          <span
+                            class="sc-iCoJwv hcqfeh"
+                          >
+                            Synthetic phonics row 1. The cells contain invented display values, not pronunciation guidance.
+                          </span>
+                        </div>
+                      </th>
+                      <td
+                        class="sc-bdnzMm cjtGPa"
+                      >
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY jiDvWg"
+                        >
+                          <span
+                            class="sc-iCoJwv fJfyQT"
+                          >
+                            i, î, y
+                          </span>
+                          <span
+                            class="sc-iCoJwv hcqfeh"
+                          >
+                            demo-french-1a, demo-french-1b
+                          </span>
+                        </div>
+                      </td>
+                      <td
+                        class="sc-bdnzMm cjtGPa"
+                      >
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY jiDvWg"
+                        >
+                          <span
+                            class="sc-iCoJwv fJfyQT"
+                          >
+                            i, í, y
+                          </span>
+                          <span
+                            class="sc-iCoJwv hcqfeh"
+                          >
+                            demo-spanish-1a, demo-spanish-1b
+                          </span>
+                        </div>
+                      </td>
+                      <td
+                        class="sc-bdnzMm cjtGPa"
+                      >
+                        not used in German
+                      </td>
+                    </tr>
+                    <tr
+                      class="sc-bdnzMm iwyEGI"
+                    >
+                      <th
+                        class="sc-bdnzMm cjtGPa"
+                        scope="row"
+                      >
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+                        >
+                          <span
+                            class="sc-iCoJwv gVIhdG"
+                          >
+                            /i:/
+                          </span>
+                          <span
+                            class="sc-iCoJwv hcqfeh"
+                          >
+                            Synthetic phonics row 2. The cells contain invented display values, not pronunciation guidance.
+                          </span>
+                        </div>
+                      </th>
+                      <td
+                        class="sc-bdnzMm cjtGPa"
+                      >
+                        not used in French
+                      </td>
+                      <td
+                        class="sc-bdnzMm cjtGPa"
+                      >
+                        not used in Spanish
+                      </td>
+                      <td
+                        class="sc-bdnzMm cjtGPa"
+                      >
+                        <div
+                          class="sc-bdnzMm sc-jSFiLV jKnkAY jiDvWg"
+                        >
+                          <span
+                            class="sc-iCoJwv fJfyQT"
+                          >
+                            de-ü-2
+                          </span>
+                          <span
+                            class="sc-iCoJwv hcqfeh"
+                          >
+                            demo-german-2a, demo-german-2b
+                          </span>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

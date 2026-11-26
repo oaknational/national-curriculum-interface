@@ -1,0 +1,21 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ConnectorList > matches snapshot 1`] = `
+<body>
+  <div>
+    <ul
+      class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+    >
+      <li>
+        First
+      </li>
+      <li>
+        Second
+      </li>
+      <li>
+        Third
+      </li>
+    </ul>
+  </div>
+</body>
+`;

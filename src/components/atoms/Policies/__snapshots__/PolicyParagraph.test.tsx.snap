@@ -1,0 +1,13 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PolicyParagraph > matches snapshot 1`] = `
+<body>
+  <div>
+    <p
+      class="sc-fKgHfm ffYtDl"
+    >
+      We use cookies to improve the service.
+    </p>
+  </div>
+</body>
+`;

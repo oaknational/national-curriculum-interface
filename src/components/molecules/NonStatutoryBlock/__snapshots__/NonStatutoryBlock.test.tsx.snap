@@ -1,0 +1,22 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NonStatutoryBlock > renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV dzDFns hvZPyC"
+    >
+      <h6
+        class="sc-hHEhZx hVgFrU"
+      >
+        Non-statutory guidance
+      </h6>
+      <p
+        class="sc-fKgHfm ffYtDl"
+      >
+        Students should be able to identify algorithms.
+      </p>
+    </div>
+  </div>
+</body>
+`;

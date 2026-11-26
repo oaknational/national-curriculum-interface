@@ -1,0 +1,163 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SubStrandFilter > renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+    >
+      <fieldset
+        aria-label="Choose a sub strand"
+        class="sc-bdnzMm sc-jSFiLV fLMxHK dAsWYJ"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-csTcnj eShMUP jnwpkW fxHenv"
+        >
+          <span
+            class="sc-pNXYm LEogv"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV fkfiZZ cMVemW"
+            >
+              <input
+                checked=""
+                class="sc-jOFsFB biMVgG"
+                id="_r_0_"
+                name="sub-strands"
+                type="radio"
+                value="$$all$$"
+              />
+              <div
+                class="sc-bdnzMm sc-jSFiLV sc-kHWVel gEbbFO cFayTI dUeBvC"
+              />
+            </div>
+          </span>
+          <label
+            class="sc-eirtFR sc-lbVvBA sc-gGLAoT eXVXMW fGyavR jIbQoe"
+            for="_r_0_"
+            pointer-events="none"
+          >
+            All
+          </label>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-csTcnj eShMUP jnwpkW fxHenv"
+        >
+          <span
+            class="sc-pNXYm LEogv"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV fkfiZZ cMVemW"
+            >
+              <input
+                class="sc-jOFsFB biMVgG"
+                id="_r_1_"
+                name="sub-strands"
+                type="radio"
+                value="test-1"
+              />
+              <div
+                class="sc-bdnzMm sc-jSFiLV sc-kHWVel gEbbFO cFayTI dUeBvC"
+              />
+            </div>
+          </span>
+          <label
+            class="sc-eirtFR sc-lbVvBA sc-gGLAoT eXVXMW fGyavR jIbQoe"
+            for="_r_1_"
+            pointer-events="none"
+          >
+            Test 1
+          </label>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-csTcnj eShMUP jnwpkW fxHenv"
+        >
+          <span
+            class="sc-pNXYm LEogv"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV fkfiZZ cMVemW"
+            >
+              <input
+                class="sc-jOFsFB biMVgG"
+                id="_r_2_"
+                name="sub-strands"
+                type="radio"
+                value="test-2"
+              />
+              <div
+                class="sc-bdnzMm sc-jSFiLV sc-kHWVel gEbbFO cFayTI dUeBvC"
+              />
+            </div>
+          </span>
+          <label
+            class="sc-eirtFR sc-lbVvBA sc-gGLAoT eXVXMW fGyavR jIbQoe"
+            for="_r_2_"
+            pointer-events="none"
+          >
+            Test 2
+          </label>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-csTcnj eShMUP jnwpkW fxHenv"
+        >
+          <span
+            class="sc-pNXYm LEogv"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV fkfiZZ cMVemW"
+            >
+              <input
+                class="sc-jOFsFB biMVgG"
+                id="_r_3_"
+                name="sub-strands"
+                type="radio"
+                value="test-3"
+              />
+              <div
+                class="sc-bdnzMm sc-jSFiLV sc-kHWVel gEbbFO cFayTI dUeBvC"
+              />
+            </div>
+          </span>
+          <label
+            class="sc-eirtFR sc-lbVvBA sc-gGLAoT eXVXMW fGyavR jIbQoe"
+            for="_r_3_"
+            pointer-events="none"
+          >
+            Test 3
+          </label>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-csTcnj eShMUP jnwpkW fxHenv"
+        >
+          <span
+            class="sc-pNXYm LEogv"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV fkfiZZ cMVemW"
+            >
+              <input
+                class="sc-jOFsFB biMVgG"
+                id="_r_4_"
+                name="sub-strands"
+                type="radio"
+                value="test-4"
+              />
+              <div
+                class="sc-bdnzMm sc-jSFiLV sc-kHWVel gEbbFO cFayTI dUeBvC"
+              />
+            </div>
+          </span>
+          <label
+            class="sc-eirtFR sc-lbVvBA sc-gGLAoT eXVXMW fGyavR jIbQoe"
+            for="_r_4_"
+            pointer-events="none"
+          >
+            Test 4
+          </label>
+        </div>
+      </fieldset>
+    </div>
+  </div>
+</body>
+`;

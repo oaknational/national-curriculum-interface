@@ -1,0 +1,57 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`DescriptorModalHeader > renders descriptor context tags and content descriptor text 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jKnkAY kShiep"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY hpJIRg"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+        >
+          <div
+            class="sc-bdnzMm jKnkAY"
+          >
+            Computing
+          </div>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+        >
+          <div
+            class="sc-bdnzMm jKnkAY"
+          >
+            Key stage 2
+          </div>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+        >
+          <div
+            class="sc-bdnzMm jKnkAY"
+          >
+            Programming
+          </div>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV erSKdx cTuOkC"
+        >
+          <div
+            class="sc-bdnzMm jKnkAY"
+          >
+            Algorithms
+          </div>
+        </div>
+      </div>
+      <p
+        class="sc-fKgHfm ffYtDl"
+      >
+        Use sequence, selection, and repetition in programs
+      </p>
+    </div>
+  </div>
+</body>
+`;

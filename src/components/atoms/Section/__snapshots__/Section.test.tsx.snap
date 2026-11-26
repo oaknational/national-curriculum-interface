@@ -1,0 +1,35 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Section > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm iwyEGI"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV hmKnNf dxEusI"
+        >
+          <h2
+            class="sc-hHEhZx Weeea"
+          >
+            Section Title
+          </h2>
+          <p
+            class="sc-fKgHfm hmDjvk"
+          >
+            Section body
+          </p>
+          <p
+            class="sc-fKgHfm cYWPvC"
+          >
+            This is a child component.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

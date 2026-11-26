@@ -1,0 +1,35 @@
+body {
+}
+
+/* MathJax svgs (PortableTextDefault), from MathJax's own stylesheet. */
+.math {
+  direction: ltr;
+}
+
+.math > svg {
+  overflow: visible;
+  min-height: 1px;
+  min-width: 1px;
+}
+
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+*::-webkit-scrollbar-thumb {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 3.5px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@supports (-moz-appearance: none) {
+  * {
+    scrollbar-color: rgba(0, 0, 0, 0.5) transparent;
+    scrollbar-width: thin;
+  }
+}

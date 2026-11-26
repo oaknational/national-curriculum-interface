@@ -1,0 +1,49 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PhonicsGuidanceBanner > tells teachers to teach phonics alongside the other statutory content 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV hGpqDc feMNTo"
+      data-testid="oak-inline-banner"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV dcgCHr bMyPQl"
+      >
+        <div
+          class="sc-bdnzMm jKnkAY"
+        >
+          <span
+            class="sc-bdnzMm fCsoRi"
+            data-testid="inline-banner-icon"
+          >
+            <img
+              alt=""
+              class="sc-gtsusp kLhrfN"
+              data-nimg="fill"
+              decoding="async"
+              loading="lazy"
+              src="https://res.cloudinary.com/oak-web-application/image/upload/v1709052869/icons/Icon_Info_vsx3xi.svg"
+              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+            />
+          </span>
+        </div>
+        <div
+          class="sc-bdnzMm sc-jSFiLV jBHCIb imjLXB"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV jBHCIb hMmmLc"
+          >
+            <div
+              class="sc-bdnzMm Hznjb"
+              data-testid="inline-banner-message"
+            >
+              To achieve this, teachers should teach phonics alongside the other statutory content for their chosen language at each key stage.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

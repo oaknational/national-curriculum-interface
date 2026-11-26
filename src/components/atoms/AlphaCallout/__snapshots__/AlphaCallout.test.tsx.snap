@@ -1,0 +1,102 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`AlphaCallout > renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV gLeFxT jtdiKs"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV sc-dPaMrS gymuAx gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm sc-cTJkAb liyZYP ffCxDs"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV sc-jNnmvK jKnkAY jtdiKs cwMFBi"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV qIZMZ hPOPmB"
+            >
+              <h2
+                class="sc-hHEhZx krsA-DY"
+              >
+                Digital national curriculum
+              </h2>
+              <p
+                class="sc-fKgHfm gqVvLZ"
+              >
+                This is a prototype of the digital national curriculum; the final version will look different as it develops further.
+              </p>
+              <p
+                class="sc-fKgHfm gqVvLZ"
+              >
+                We recommend viewing the curriculum content through this tool and providing feedback through our
+                 
+                <a
+                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-bTJRnj gtQtLs"
+                  href="https://consult.education.gov.uk/curriculum-strategy/education-for-all-a-national-curriculum/"
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  <span
+                    class="sc-iCoJwv gVIhdG"
+                  >
+                    public consultation
+                    <span
+                      class="sc-pNXYm LEogv"
+                    >
+                       (opens in a new tab)
+                    </span>
+                  </span>
+                </a>
+                .
+              </p>
+            </div>
+            <div
+              class="sc-bdnzMm sc-jSFiLV bVXLuV jtdiKs"
+            />
+            <div
+              class="sc-bdnzMm sc-jSFiLV jKnkAY gQwGSc"
+            >
+              <div
+                class="sc-bdnzMm sc-jSFiLV lmRnlT cTuOkC"
+              >
+                <div
+                  class="sc-bdnzMm jKnkAY"
+                >
+                  Alpha
+                </div>
+              </div>
+              <p
+                class="sc-fKgHfm fnsVpt"
+              >
+                Your feedback will help the DfE to improve it further. If you would like to take part, please
+                 
+                <a
+                  class="sc-iJCTme esfqKH sc-iNiODL fmgciH sc-bTJRnj gtQtLs"
+                  href="https://forms.cloud.microsoft/e/dsWbmAqTxp"
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  <span
+                    class="sc-iCoJwv gVIhdG"
+                  >
+                    sign up for research
+                    <span
+                      class="sc-pNXYm LEogv"
+                    >
+                       (opens in a new tab)
+                    </span>
+                  </span>
+                </a>
+                .
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;

@@ -1,0 +1,23 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PolicySection > matches snapshot 1`] = `
+<body>
+  <div>
+    <section
+      aria-labelledby="managing-cookies-heading"
+      class="sc-bdnzMm sc-jSFiLV jKnkAY jiDvWg"
+      id="managing-cookies"
+    >
+      <h2
+        class="sc-hHEhZx dVjLLR"
+        id="managing-cookies-heading"
+      >
+        Managing cookies
+      </h2>
+      <p>
+        Section body
+      </p>
+    </section>
+  </div>
+</body>
+`;

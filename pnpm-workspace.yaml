@@ -1,0 +1,24 @@
+packages:
+  - "."
+
+engineStrict: true
+
+allowBuilds:
+  core-js-pure: false
+  esbuild: false
+  sharp: false
+  unrs-resolver: false
+  "@oaknational/oak-components": true
+  core-js: false
+  "@posthog/cli": true
+minimumReleaseAgeExclude:
+  - "@oaknational/oak-components"
+
+overrides:
+  # The published Oak Components build has no Tiptap imports in its JS or types.
+  "@oaknational/oak-components@3.30.2>@tiptap/react": "-"
+  # Both Webpack tools declare older ranges than their security fixes.
+  "@storybook/builder-webpack5@10.6.8>webpack-dev-middleware": "^7.4.6"
+  "fork-ts-checker-webpack-plugin@9.2.0>minimatch": "^11.0.9"
+  # The VS Code Markdown test plugin uses KaTeX's renderToString API.
+  "@vscode/markdown-it-katex@1.1.2>katex": "^0.19.1"

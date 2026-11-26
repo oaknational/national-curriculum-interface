@@ -1,0 +1,97 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  merge_group:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: lint, check types
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup toolchain
+        uses: ./.github/actions/setup_node_pnpm
+        with:
+          node_version_file: package.json
+          node_cache: pnpm
+
+      - name: Check formatting
+        run: pnpm format:check
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Generate types
+        run: pnpm next typegen
+
+      - name: Type-check
+        run: pnpm type-check
+
+  test:
+    name: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup toolchain
+        uses: ./.github/actions/setup_node_pnpm
+        with:
+          node_version_file: package.json
+          node_cache: pnpm
+
+      - name: Generate types
+        run: pnpm next typegen
+
+      - name: Test
+        run: pnpm test:ci
+
+  test-e2e:
+    name: e2e tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup toolchain
+        uses: ./.github/actions/setup_node_pnpm
+        with:
+          node_version_file: package.json
+          node_cache: pnpm
+
+      - name: Generate types
+        run: pnpm next typegen
+
+      - name: Run Playwright E2E
+        uses: ./.github/actions/playwright
+        with:
+          test_command: test:e2e
+          branch_name: ${{ github.head_ref || github.ref_name }}
+          artifact_name: playwright-report
+          artifact_retention_days: "7"
+        env:
+          CI: true
+          BACKEND: mock
+          NEXT_PUBLIC_OAK_ASSETS_HOST: res.cloudinary.com
+          NEXT_PUBLIC_OAK_ASSETS_PATH: oak-web-application/image/upload
+          NEXT_PUBLIC_BASE_URL: http://localhost:3000

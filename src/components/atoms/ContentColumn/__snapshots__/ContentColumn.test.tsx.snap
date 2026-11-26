@@ -1,0 +1,15 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ContentColumn > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV dzOfon bIebSj"
+    >
+      <p>
+        Column content
+      </p>
+    </div>
+  </div>
+</body>
+`;

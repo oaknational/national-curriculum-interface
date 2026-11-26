@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+# Digital national curriculum - security vulnerability reporting
+
+# Report security vulnerabilities privately using the contact below.
+Contact: mailto:security@thenational.academy
+
+# We accept security reports in English.
+Preferred-Languages: en
+
+# Encrypt reports using the public key for the security contact above.
+Encryption: https://nationalcurriculum.uk/.well-known/pgp-key.txt
+
+# This contact information is valid until the date below.
+Expires: 2027-11-30T23:59:59Z
+
+# The official location of this file.
+Canonical: https://nationalcurriculum.uk/.well-known/security.txt
+
+# File format: https://www.rfc-editor.org/rfc/rfc9116.html
+
+-----BEGIN PGP SIGNATURE-----
+
+wsGpBAEBCABdBYJrBCBgCRCnGs3Act6IFjUUAAAAAAAcABBzYWx0QG5vdGF0
+aW9ucy5vcGVucGdwanMub3JnidsUKTh71wfujjFyIgzj9BYhBG705y+kqvGJ
+i7IA6qcazcBy3ogWAABuhhAAmuqJur9zSd1/CwUIFgdJnD5FJOxLnoqb52Rn
+KK/O6U+MQtqEM/BH/5YYuKGMjkWie9lOKzru3zBUp5TtyKuOrXtd8zBTP1rm
+b4AiMFAU51kcpvPYZDQwgPs0Gsj4mgc1oO0fytckL7NIXkXu0YjNFKWDafms
+pzslfHSOrDoHdgexRNXSaFaSOF1WQsx2kRf4CLl82ENGmOwSwRlz/3JBQhf4
+BBbX+ZnzpAwkmq3ylt2sp+CXJ6+XuJP+6D3b6AThsqLXpiCzTYcvo+jRogCK
+2Zkh4hscPNfSAEcVjNsrZaRSk+8nGP+qeJyDdHGTaj/rsxV3J8PBqEVFS/3+
+OQAyEy+5/4XoBawD08QShAGmEtes/IRxEIlzFfJFAeE1KiMHBwLfqsi6AGu0
+sx9ySYL0Bih1pVFd1iHqo1pvK6F5y7GMCy8yVfIpx4B2vQYLH6IJunXPvJCu
+xFibrV4WUZplDo+hSmWqLFT3RHftZFaGW8RN4JaioLs1e/22JP+JtLS9lPRB
+BDYBGsXfHJhId6+b1Nc1opMWkMm/XtOnLYZoABhQ3KW9XEIsVZ3xC4uMsJd3
+jVxT1Fvb547ZHeKYo8+oQdKc0MyKEurOjNWk13XkhmPFLVG/TvTj8e40kA/6
+r3zJLwKNtaYAN/MFFdcMIS2acdLviRQI5ImDMuOvJIXk8qQ=
+=rEJT
+-----END PGP SIGNATURE-----

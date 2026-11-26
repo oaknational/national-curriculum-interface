@@ -1,0 +1,479 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SubStrandCard > hides the sub-strand's own heading, description and divider, but keeps the statement, when it duplicates its strand 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jUlYMz dxEusI"
+      id="ks1-test"
+      style="scroll-margin-top: 16px;"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+      >
+        <p
+          class="sc-fKgHfm kgqylV"
+          data-testid="sub-strand-statement"
+        >
+          Pupils should be taught how to/about...
+        </p>
+        <ul
+          class="sc-bdnzMm sc-jSFiLV sc-fiCWFp jKnkAY dxEusI cHIexT"
+        >
+          <li
+            class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV hFMRa-d ecvVsP"
+            >
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Duplicate cd
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`SubStrandCard > with description 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jUlYMz dxEusI"
+      id="ks1-test"
+      style="scroll-margin-top: 16px;"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+      >
+        <h4
+          class="sc-hHEhZx krsA-DY"
+        >
+          Test
+        </h4>
+        <p
+          class="sc-fKgHfm ffYtDl"
+        >
+          test description
+        </p>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV fDZzFM jtdiKs"
+      />
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+      >
+        <p
+          class="sc-fKgHfm kgqylV"
+          data-testid="sub-strand-statement"
+        >
+          Pupils should be taught how to/about...
+        </p>
+        <ul
+          class="sc-bdnzMm sc-jSFiLV sc-fiCWFp jKnkAY dxEusI cHIexT"
+        >
+          <li
+            class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+            >
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Cd1
+              </p>
+            </div>
+            <ul
+              class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+            >
+              <li
+                class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    SubCd1
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </li>
+          <li
+            class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+            >
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Cd2
+              </p>
+            </div>
+            <ul
+              class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+            >
+              <li
+                class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    SubCd2
+                  </p>
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV sc-ByClc expQov eninBL kNRZxP"
+                  >
+                    <div
+                      class="sc-bdnzMm sc-jSFiLV sc-biHaCP jKnkAY kvyQcV bhfFLM"
+                    >
+                      <a
+                        aria-label="Additional information for SubCd2"
+                        class="sc-iJCTme dGLOGf sc-iNiODL fmgciH"
+                        href="#test/sub-content-descriptor/subCd2"
+                      >
+                        <span
+                          class="sc-iCoJwv gVIhdG"
+                        >
+                          Additional information
+                        </span>
+                        <div
+                          class="sc-bdnzMm gNdEL"
+                        >
+                          <span
+                            class="sc-bdnzMm fCsoRi sc-cxNJCM cwRemJ"
+                          >
+                            <img
+                              alt=""
+                              class="sc-gtsusp cgdDeM"
+                              data-nimg="fill"
+                              decoding="async"
+                              loading="lazy"
+                              src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                            />
+                          </span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    SubCd3
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </li>
+          <li
+            class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+            >
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Cd3
+              </p>
+            </div>
+            <ul
+              class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+            >
+              <li
+                class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV hFMRa-d ecvVsP"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    SubCd4
+                  </p>
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV sc-ByClc expQov eninBL kNRZxP"
+                  >
+                    <div
+                      class="sc-bdnzMm sc-jSFiLV sc-biHaCP jKnkAY kvyQcV bhfFLM"
+                    >
+                      <a
+                        aria-label="Additional information for SubCd4"
+                        class="sc-iJCTme dGLOGf sc-iNiODL fmgciH"
+                        href="#test/sub-content-descriptor/subCd4"
+                      >
+                        <span
+                          class="sc-iCoJwv gVIhdG"
+                        >
+                          Additional information
+                        </span>
+                        <div
+                          class="sc-bdnzMm gNdEL"
+                        >
+                          <span
+                            class="sc-bdnzMm fCsoRi sc-cxNJCM cwRemJ"
+                          >
+                            <img
+                              alt=""
+                              class="sc-gtsusp cgdDeM"
+                              data-nimg="fill"
+                              decoding="async"
+                              loading="lazy"
+                              src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                            />
+                          </span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`SubStrandCard > without description 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jUlYMz dxEusI"
+      id="ks1-test"
+      style="scroll-margin-top: 16px;"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+      >
+        <h4
+          class="sc-hHEhZx krsA-DY"
+        >
+          Test
+        </h4>
+        <p
+          class="sc-fKgHfm ffYtDl"
+        >
+          Sub strand description
+        </p>
+      </div>
+      <div
+        class="sc-bdnzMm sc-jSFiLV fDZzFM jtdiKs"
+      />
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+      >
+        <p
+          class="sc-fKgHfm kgqylV"
+          data-testid="sub-strand-statement"
+        >
+          Pupils should be taught about...
+        </p>
+        <ul
+          class="sc-bdnzMm sc-jSFiLV sc-fiCWFp jKnkAY dxEusI cHIexT"
+        >
+          <li
+            class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+            >
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Cd1
+              </p>
+            </div>
+            <ul
+              class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+            >
+              <li
+                class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    SubCd1
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </li>
+          <li
+            class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+            >
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Cd2
+              </p>
+            </div>
+            <ul
+              class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+            >
+              <li
+                class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    SubCd2
+                  </p>
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV sc-ByClc expQov eninBL kNRZxP"
+                  >
+                    <div
+                      class="sc-bdnzMm sc-jSFiLV sc-biHaCP jKnkAY kvyQcV bhfFLM"
+                    >
+                      <a
+                        aria-label="Additional information for SubCd2"
+                        class="sc-iJCTme dGLOGf sc-iNiODL fmgciH"
+                        href="#test/sub-content-descriptor/subCd2"
+                      >
+                        <span
+                          class="sc-iCoJwv gVIhdG"
+                        >
+                          Additional information
+                        </span>
+                        <div
+                          class="sc-bdnzMm gNdEL"
+                        >
+                          <span
+                            class="sc-bdnzMm fCsoRi sc-cxNJCM cwRemJ"
+                          >
+                            <img
+                              alt=""
+                              class="sc-gtsusp cgdDeM"
+                              data-nimg="fill"
+                              decoding="async"
+                              loading="lazy"
+                              src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                            />
+                          </span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li
+                class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    SubCd3
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </li>
+          <li
+            class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+          >
+            <div
+              class="sc-bdnzMm sc-jSFiLV ldKVF ecvVsP"
+            >
+              <p
+                class="sc-fKgHfm ffYtDl"
+              >
+                Cd3
+              </p>
+            </div>
+            <ul
+              class="sc-iwajGE sc-bTJRnj djtrdw dggkww"
+            >
+              <li
+                class="sc-bdnzMm sc-jSFiLV jKnkAY jtdiKs"
+              >
+                <div
+                  class="sc-bdnzMm sc-jSFiLV hFMRa-d ecvVsP"
+                >
+                  <p
+                    class="sc-fKgHfm ffYtDl"
+                  >
+                    SubCd4
+                  </p>
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV sc-ByClc expQov eninBL kNRZxP"
+                  >
+                    <div
+                      class="sc-bdnzMm sc-jSFiLV sc-biHaCP jKnkAY kvyQcV bhfFLM"
+                    >
+                      <a
+                        aria-label="Additional information for SubCd4"
+                        class="sc-iJCTme dGLOGf sc-iNiODL fmgciH"
+                        href="#test/sub-content-descriptor/subCd4"
+                      >
+                        <span
+                          class="sc-iCoJwv gVIhdG"
+                        >
+                          Additional information
+                        </span>
+                        <div
+                          class="sc-bdnzMm gNdEL"
+                        >
+                          <span
+                            class="sc-bdnzMm fCsoRi sc-cxNJCM cwRemJ"
+                          >
+                            <img
+                              alt=""
+                              class="sc-gtsusp cgdDeM"
+                              data-nimg="fill"
+                              decoding="async"
+                              loading="lazy"
+                              src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                            />
+                          </span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+`;

@@ -1,0 +1,49 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SubjectHeader > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm jHPEEC"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm liyZYP"
+        >
+          <h1
+            class="sc-hHEhZx sPfsI"
+          >
+            Mathematics
+          </h1>
+        </div>
+      </div>
+    </div>
+    <div
+      class="sc-bdnzMm jgNbfk"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV cxXSAa kslTXL"
+        >
+          <h1
+            class="sc-hHEhZx dNwxId"
+          >
+            Mathematics
+          </h1>
+        </div>
+      </div>
+    </div>
+    <div
+      class="sc-bdnzMm iDkGqz"
+    />
+    <div
+      class="sc-bdnzMm cHPYqz"
+      style="top: 0px;"
+    />
+  </div>
+</body>
+`;

@@ -1,0 +1,33 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`StrandCard > renders correctly 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jKnkAY dfvSmk"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV jKnkAY cdezcn"
+        id="test"
+        style="scroll-margin-top: 16px;"
+      >
+        <h3
+          class="sc-hHEhZx dVjLLR"
+        >
+          Test strand name
+        </h3>
+        <div
+          class="sc-bdnzMm sc-jSFiLV jKnkAY dfvSmk"
+        >
+          <p
+            class="sc-fKgHfm ffYtDl"
+          >
+            Test strand description
+          </p>
+        </div>
+      </div>
+      content
+    </div>
+  </div>
+</body>
+`;

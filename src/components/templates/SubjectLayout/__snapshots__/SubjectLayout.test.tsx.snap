@@ -1,0 +1,206 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SubjectLayout > matches snapshot 1`] = `
+<body>
+  <div>
+    <div
+      class="sc-bdnzMm sc-jSFiLV jKnkAY dxEusI"
+    >
+      <div
+        class="sc-bdnzMm sc-jSFiLV bKIszo jtdiKs"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+        >
+          <div
+            class="sc-bdnzMm liyZYP"
+          >
+            <nav
+              aria-label="Breadcrumb"
+              class="sc-bdnzMm cpFPeL"
+            >
+              <ul
+                class="sc-jHcZRW dfikOY"
+              >
+                <li
+                  class="sc-bQCHJr iGjLis"
+                >
+                  <a
+                    class="sc-iJCTme dGLOGf sc-iNiODL fmgciH"
+                    href="/"
+                    style="overflow: hidden;"
+                  >
+                    <span
+                      class="sc-iCoJwv gVIhdG"
+                    >
+                      <div
+                        class="sc-bdnzMm bEQXZM"
+                      >
+                        Home
+                      </div>
+                    </span>
+                  </a>
+                </li>
+                <li
+                  class="sc-bQCHJr iGjLis"
+                >
+                  <span
+                    class="sc-bdnzMm hBZkdi"
+                  >
+                    <img
+                      alt=""
+                      class="sc-gtsusp cgdDeM"
+                      data-nimg="fill"
+                      decoding="async"
+                      loading="lazy"
+                      src="https://res.cloudinary.com/oak-web-application/image/upload/v1707752509/icons/vk9xxxhnsltsickom6q9.svg"
+                      style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                    />
+                  </span>
+                  <div
+                    aria-current="page"
+                    class="sc-bdnzMm bEQXZM"
+                  >
+                    Mathematics
+                  </div>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <div
+        class="sc-bdnzMm jHPEEC"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+        >
+          <div
+            class="sc-bdnzMm liyZYP"
+          >
+            <h1
+              class="sc-hHEhZx sPfsI"
+            >
+              Mathematics
+            </h1>
+          </div>
+        </div>
+      </div>
+      <div
+        class="sc-bdnzMm jgNbfk"
+      >
+        <div
+          class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV cxXSAa kslTXL"
+          >
+            <h1
+              class="sc-hHEhZx dNwxId"
+            >
+              Mathematics
+            </h1>
+          </div>
+        </div>
+      </div>
+      <div
+        class="sc-bdnzMm iDkGqz"
+      />
+      <div
+        class="sc-bdnzMm cHPYqz"
+        style="top: 0px;"
+      >
+        <nav
+          aria-label="Key stages and year groups"
+          class="sc-bdnzMm hQalUS"
+          data-testid="subject-tab-bar"
+          style="border-top: 1px solid white;"
+        >
+          <div
+            class="sc-bdnzMm sc-jSFiLV sc-dPaMrS edlcKR gxrXpr"
+          >
+            <div
+              class="sc-bdnzMm cwPKwE"
+            >
+              <div
+                class="sc-bdnzMm liyZYP"
+              >
+                <div
+                  class="sc-bdnzMm cwPKwE"
+                >
+                  <div
+                    class="sc-bdnzMm sc-jSFiLV sc-bTJRnj lgHFEP jtdiKs dGGGuL"
+                    data-testid="tabs-row"
+                    id="_r_0_"
+                    tabindex="-1"
+                  >
+                    <a
+                      class="sc-hfVyXe iEbyPw"
+                      href="/subjects/mathematics/by-keystage/overview"
+                    >
+                      <span
+                        class="sc-iCoJwv sc-biHaCP ONNrE TfgPD"
+                      >
+                        Overview
+                      </span>
+                    </a>
+                    <a
+                      aria-current="page"
+                      class="sc-hfVyXe iEbyPw"
+                      href="/subjects/mathematics/by-keystage/ks1"
+                    >
+                      <span
+                        class="sc-iCoJwv sc-biHaCP ONNrE TfgPD"
+                      >
+                        Key stage 1
+                      </span>
+                    </a>
+                    <a
+                      class="sc-hfVyXe iEbyPw"
+                      href="/subjects/mathematics/by-keystage/ks2"
+                    >
+                      <span
+                        class="sc-iCoJwv sc-biHaCP ONNrE TfgPD"
+                      >
+                        Key stage 2
+                      </span>
+                    </a>
+                    <a
+                      class="sc-hfVyXe iEbyPw"
+                      href="/subjects/mathematics/by-keystage/ks3"
+                    >
+                      <span
+                        class="sc-iCoJwv sc-biHaCP ONNrE TfgPD"
+                      >
+                        Key stage 3
+                      </span>
+                    </a>
+                  </div>
+                  <div
+                    aria-hidden="true"
+                    class="sc-hQYpHy jWfNnx"
+                    data-testid="tabs-left-fade"
+                  />
+                  <div
+                    aria-hidden="true"
+                    class="sc-fTFNpJ hFNvQz"
+                    data-testid="tabs-right-fade"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <div
+        class="sc-bdnzMm jKnkAY"
+      />
+      <div
+        class="sc-bdnzMm lamvGI"
+      >
+        placeholder
+      </div>
+    </div>
+  </div>
+</body>
+`;

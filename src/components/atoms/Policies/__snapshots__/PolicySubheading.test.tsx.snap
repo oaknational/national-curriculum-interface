@@ -1,0 +1,14 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PolicySubheading > matches snapshot 1`] = `
+<body>
+  <div>
+    <h2
+      class="sc-hHEhZx dVjLLR"
+      id="what-cookies-we-use-heading"
+    >
+      What cookies we use
+    </h2>
+  </div>
+</body>
+`;
