@@ -120,12 +120,26 @@ export default function AccessibilityPage() {
             </Policies.Paragraph>
             <Policies.Paragraph>
               If you need information on this website in a different format,
-              like accessible PDF, email{" "}
-              <OakLink href="mailto:help@thenational.academy">
-                help@thenational.academy
-              </OakLink>
-              .
+              like accessible PDF:
             </Policies.Paragraph>
+            <Policies.List
+              items={[
+                <>
+                  email{" "}
+                  <OakLink href="mailto:help@thenational.academy">
+                    help@thenational.academy
+                  </OakLink>
+                  , or;
+                </>,
+                <>
+                  visit{" "}
+                  <OakLink href="https://assets.publishing.service.gov.uk/media/6b09c2fedd1c746a6c9dc0ae/National_curriculum_in_England_-_framework_for_key_stages_1_to_4.pdf">
+                    the Department for Education website
+                  </OakLink>
+                  .
+                </>,
+              ]}
+            />
             <Policies.Paragraph>
               Please also contact us if you find any problems which are not
               listed on this page or think we are not meeting accessibility
